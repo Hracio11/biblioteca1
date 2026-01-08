@@ -1,0 +1,115 @@
+/* Windows XP (Luna) inspired theme */
+
+body {
+  font-family: Tahoma, 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(#dde9ff, #cfdff4);
+  color: #000;
+  padding: 20px;
+}
+
+/* Window container */
+.xp-window {
+  background: #ececec;
+  border: 2px solid #9baecf;
+  margin: 20px auto;
+  border-radius: 2px;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.15);
+}
+
+/* Title bar */
+.xp-title {
+  background: linear-gradient(#2a6fb0, #0b4a86);
+  color: #fff;
+  padding: 6px 10px;
+  font-weight: bold;
+  font-size: 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* Content area */
+.xp-content {
+  padding: 12px;
+}
+
+/* Buttons - XP bevel */
+.btn {
+  background: linear-gradient(#f5f5f5, #cfcfcf);
+  border: 2px solid #9aa8bf;
+  color: #000;
+  padding: 6px 10px;
+  text-transform: none;
+  box-shadow: inset 0 1px 0 #fff;
+  border-radius: 2px;
+}
+
+.btn:hover {
+  background: linear-gradient(#fff, #dfdfdf);
+}
+
+.btn-danger {
+  background: linear-gradient(#ffd3d3, #ffd9d9);
+  border-color: #c97a7a;
+}
+
+.btn-primary {
+  background: linear-gradient(#d6e8ff, #aac8ff);
+  border-color: #6e9bd6;
+}
+
+/* Tables */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 100%;
+  background-color: #fff;
+  color: #000;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #9baecf;
+  text-align: left;
+}
+
+th {
+  background: linear-gradient(#e2edff, #c7daf8);
+  color: #000;
+  text-transform: uppercase;
+  border-bottom: 2px solid #9baecf;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #f1f5fb;
+}
+
+tr:hover { background-color: #e9f1ff; }
+
+/* Form controls */
+.form-control, .form-select {
+  background: #fff;
+  border: 2px solid #9aa8bf;
+  padding: 6px;
+  box-shadow: inset 0 1px 0 #fff;
+  border-radius: 2px;
+}
+
+/* Links */
+a {
+  color: #0b53a0;
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; color:#083a72; }
+
+/* Headings */
+h1, h2 { color: #063f6a; font-weight: bold; }
+
+/* Container width */
+.container { max-width: 960px; }
+
+/* Small tweaks */
+ul { list-style: none; padding: 0; }
+li { margin: 10px 0; }
+
+footer { margin-top: 20px; color: #063f6a; font-size: 12px; }
